@@ -23,6 +23,7 @@ All built as single-file HTML5 games, playable free in your browser:
 - 📝 **[Quick Notes](https://coolyash210.github.io/notes-app/)** — search, pin, colour labels
 - 🧠 **[DSA Tracker](https://coolyash210.github.io/dsa-tracker/)** — coding interview prep tracker
 - 🐍 **[Neon Snake](https://coolyash210.github.io/snake-game/)** — browser game with touch controls
+- 📄 **[Resume Analyzer](https://coolyash210.github.io/resume-analyzer/)** — keyword match score against job descriptions, fully client-side
 
 ## 🛠️ What I work with
 `JavaScript` `HTML/CSS` `Python` `Kotlin` `n8n Automation` `AI Tools` `Chat & Email Support`
