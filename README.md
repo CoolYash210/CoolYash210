@@ -13,6 +13,17 @@ All built as single-file HTML5 games, playable free in your browser:
 - 💎 **[Prism Dash](https://coolyash210.github.io/gravity-bloom/games/prism-dash/)** — neon runner, speed keeps rising
 - 🎮 **[All games hub](https://coolyash210.github.io/gravity-bloom/games/)**
 
+
+## 💻 Projects
+- 🌐 **[Portfolio Website](https://coolyash210.github.io/yash-portfolio/)** — my projects, skills and live demos
+- 📚 **[Study Planner](https://coolyash210.github.io/study-planner/)** — tasks, due dates, progress
+- 💰 **[Expense Tracker](https://coolyash210.github.io/expense-tracker/)** — ₹ income/expense tracking
+- 🍅 **[Pomodoro Focus](https://coolyash210.github.io/pomodoro-focus/)** — focus timer with stats
+- 🌦️ **[Weather App](https://coolyash210.github.io/weather-app/)** — live city weather, 5-day forecast
+- 📝 **[Quick Notes](https://coolyash210.github.io/notes-app/)** — search, pin, colour labels
+- 🧠 **[DSA Tracker](https://coolyash210.github.io/dsa-tracker/)** — coding interview prep tracker
+- 🐍 **[Neon Snake](https://coolyash210.github.io/snake-game/)** — browser game with touch controls
+
 ## 🛠️ What I work with
 `JavaScript` `HTML/CSS` `Python` `Kotlin` `n8n Automation` `AI Tools` `Chat & Email Support`
 
