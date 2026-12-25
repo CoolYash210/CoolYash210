@@ -1,6 +1,6 @@
 # Hi, I'm Yash Sharma 👋
 
-**Customer Support Executive at Concentrix** · **BCA (AI & ML) student** · Aspiring Software Engineer
+**BCA (AI & ML) student** · Aspiring Software Engineer · Game & Automation Builder
 
 I build practical things with AI and automation — browser games, n8n workflows, and tools that save time.
 
